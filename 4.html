@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Analysis Report</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+nav{
+    background:#0077cc;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:75%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h1{
+    color:#0077cc;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.score{
+    text-align:center;
+    background:#0077cc;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#333;
+    margin:20px 0 10px;
+}
+
+ul{
+    margin-left:25px;
+    line-height:30px;
+}
+
+button{
+    padding:12px 20px;
+    margin:20px 10px;
+    border:none;
+    border-radius:5px;
+    background:#0077cc;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+.buttons{
+    text-align:center;
+}
+
+#msg{
+    text-align:center;
+    color:green;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="2.html">Upload Resume</a>
+<a href="3.html">Analysis</a>
+<a href="4.html">Report</a>
+<a href="5.html">About</a>
+</nav>
+
+<div class="container">
+
+<h1>Resume Analysis Report</h1>
+
+<div class="score">
+<h2>Resume Score</h2>
+<h1>Overall Score: 85/100</h1>
+</div>
+
+<h2>Strengths</h2>
+
+<ul>
+<li>Clear Contact Details</li>
+<li>Good Educational Background</li>
+<li>Relevant Technical Skills</li>
+<li>Well-Structured Format</li>
+</ul>
+
+<h2>Suggestions</h2>
+
+<ul>
+<li>Add more project descriptions.</li>
+<li>Include measurable achievements.</li>
+<li>Add industry-specific keywords.</li>
+<li>Improve the professional summary.</li>
+<li>Mention certifications.</li>
+</ul>
+
+<h2>Recommended Skills</h2>
+
+<ul>
+<li>Python</li>
+<li>JavaScript</li>
+<li>SQL</li>
+<li>HTML & CSS</li>
+<li>Machine Learning</li>
+<li>Git</li>
+</ul>
+
+<div class="buttons">
+<button onclick="downloadReport()">Download Report</button>
+<button onclick="analyzeAgain()">Analyze Another Resume</button>
+</div>
+
+<p id="msg"></p>
+
+</div>
+
+<footer>
+
+<h3>AI Resume Analyzer</h3>
+
+<p><strong>Ms. Akanksha Suryawanshi</strong></p>
+
+<p>College: KBP Polytechnic, Satara</p>
+
+<p>Course: AI for Software Development</p>
+
+<p>Date: 29/06/2026</p>
+
+<p>&copy; 2026 AI Resume Analyzer</p>
+
+</footer>
+
+<script>
+
+function downloadReport(){
+    document.getElementById("msg").innerHTML =
+    "Report downloaded successfully.";
+}
+
+function analyzeAgain(){
+    document.getElementById("msg").innerHTML =
+    "Redirecting to Upload Resume page...";
+    
+    setTimeout(function(){
+        window.location.href="upload.html";
+    },1500);
+}
+
+</script>
+
+</body>
+</html>
